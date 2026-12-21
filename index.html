@@ -1,18 +1,19 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>권기준 포트폴리오</title>
-<meta name="description" content="구매·SCM 담당자 권기준의 경력 포트폴리오. 대표 성과, 한눈에 보는 프로젝트 요약, 직무 역량과 근거, 프로젝트별 문제·역할·결과, 경력과 자격을 담았다.">
+<title>권기준 경력 포트폴리오</title>
+<meta name="description" content="구매·SCM 담당자 권기준의 경력 포트폴리오. 회사별 소개와 단계별 담당 업무, 프로젝트별 문제·한 일·결과, 핵심 성과와 자격을 담았다.">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#fff;--ink:#16181d;--sub:#3d424b;--mut:#737a86;--line:#e6e8ec;--soft:#f6f7f9;--ac:#e8590c;--acs:#fff4ec}
+:root{color-scheme:light;--bg:#fff;--ink:#14171c;--sub:#3b414b;--mut:#717887;--line:#e4e7ec;--soft:#f5f7fa;--ac:#2f5480;--ac2:#4a6c94;--acs:#eef3f9}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Pretendard","Noto Sans KR","Apple SD Gothic Neo",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;word-break:keep-all}
-.band{padding:clamp(44px,6vw,80px) max(5vw,20px)}
-.in{max-width:980px;margin:0 auto}
+.band{padding:clamp(48px,6vw,84px) max(5vw,20px)}
+.in{max-width:1040px;margin:0 auto}
 h1,h2,h3{margin:0;line-height:1.3}
-.sh{display:flex;align-items:baseline;gap:12px;margin-bottom:26px}
-.sh h2{font-size:24px;font-weight:800}
-.sh p{margin:0;color:var(--mut);font-size:15px}
+.kick{font-size:13px;font-weight:700;color:var(--ac);margin-bottom:8px}
+.sh{margin-bottom:28px}
+.sh h2{font-size:clamp(24px,3vw,30px);font-weight:800;letter-spacing:-.3px}
+.sh p{margin:6px 0 0;color:var(--mut)}
 .alt{background:var(--soft)}
 html{scroll-padding-top:64px;scroll-behavior:smooth}
 a{color:inherit}
@@ -20,242 +21,262 @@ a{color:inherit}
 </style></head><body id="top">
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .in{display:flex;align-items:center;gap:16px;padding:12px 0;max-width:980px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{padding:0 max(5vw,20px)}
+nav .in{display:flex;align-items:center;gap:16px;height:60px}
 nav b{font-size:15px;white-space:nowrap}
-nav .links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
-nav .links a{color:var(--mut);text-decoration:none;font-size:14px;padding:8px 10px;border-radius:6px;white-space:nowrap}
+nav b span{color:var(--mut);font-weight:500;margin-left:6px}
+nav .links{display:flex;gap:2px;margin-left:auto}
+nav .links a{color:var(--mut);text-decoration:none;font-size:14px;padding:8px 11px;border-radius:6px;white-space:nowrap}
 nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--soft);outline:none}
-@media(max-width:600px){nav .links{display:none}}
+nav .cta{background:var(--ink);color:#fff!important;font-weight:700}
+@media(max-width:820px){nav .links a:not(.cta){display:none}}
 </style>
-<nav><div class="wrap"><div class="in"><b>권기준</b><div class="links">
-<a href="#summary">요약</a><a href="#fit">직무 역량</a><a href="#projects">프로젝트</a><a href="#career">경력</a><a href="#etc">자격·도구</a><a href="#contact">연락처</a>
+<nav><div class="wrap"><div class="in"><b>권기준<span>경력 포트폴리오</span></b><div class="links">
+<a href="#kpi">핵심 성과</a><a href="#sgem">스트로베리잼</a><a href="#hanwool">한울바이오</a><a href="#fit">직무 역량</a><a href="#etc">자격·학력</a><a class="cta" href="resume.pdf" download="권기준_이력서.pdf">이력서 PDF</a>
 </div></div></div></nav>
 
 <style>
-.hero .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:start}
-.eb{display:inline-block;font-size:13px;font-weight:700;color:var(--ac);background:var(--acs);padding:4px 10px;border-radius:99px;margin-bottom:14px}
-.hero h1{font-size:clamp(36px,5vw,46px);font-weight:800;letter-spacing:-.5px}
-.hero h1 span{font-size:.45em;font-weight:600;color:var(--mut);margin-left:10px;letter-spacing:0}
-.hero .one{font-size:clamp(19px,2.3vw,23px);font-weight:700;line-height:1.5;margin:16px 0 0;max-width:30em}
-.hero .one em{font-style:normal;color:var(--ac)}
-.hero .lead{color:var(--sub);margin:12px 0 0;max-width:38em}
-.hero img{width:128px;height:160px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
-.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.acts a{font-size:14px;font-weight:700;padding:11px 18px;border-radius:8px;text-decoration:none;border:1px solid var(--ink)}
-.acts a.p{background:var(--ink);color:#fff}
-.acts a:hover,.acts a:focus-visible{opacity:.85;outline:none}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.stats div{padding:20px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.stats div:nth-child(3n){border-right:0}.stats div:nth-last-child(-n+3){border-bottom:0}
-.stats b{display:block;font-size:clamp(24px,3vw,30px);font-weight:800;color:var(--ac);line-height:1.15}
-.stats b small{font-size:.55em;margin-left:2px}
-.stats span{font-size:14px;color:var(--mut);line-height:1.45;display:block;margin-top:6px}
-@media(max-width:760px){.stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats div{border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}.stats div:nth-child(2n){border-right:0!important}.stats div:nth-last-child(-n+2){border-bottom:0!important}}
-@media(max-width:560px){.hero .top{grid-template-columns:minmax(0,1fr) 92px;gap:16px}.hero img{width:92px;height:115px}}
+.hero{padding-bottom:40px}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,50px);font-weight:800;letter-spacing:-1px;line-height:1.2}
+.hero h1 em{font-style:normal;color:var(--ac)}
+.hero .lead{color:var(--sub);font-size:17px;margin:20px 0 0;max-width:34em}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.acts a{font-size:15px;font-weight:700;padding:12px 20px;border-radius:8px;text-decoration:none;border:1px solid var(--ink)}
+.acts a.p{background:var(--ac);border-color:var(--ac);color:#fff}
+.acts a:hover,.acts a:focus-visible{opacity:.88;outline:none}
+.card{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(20,30,50,.06)}
+.card .top{display:flex;gap:18px;align-items:center;padding:22px;background:var(--acs)}
+.card img.ph{width:92px;height:115px;object-fit:cover;border-radius:8px;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.card .top b{display:block;font-size:24px;font-weight:800}
+.card .top span{color:var(--ac);font-weight:700;font-size:15px}
+.card dl{margin:0;padding:6px 22px 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px}
+.card dt,.card dd{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px;margin:0}
+.card dt{color:var(--mut)}
+.card dd{font-weight:600}
+.card dl>*:nth-last-child(-n+2){border-bottom:0}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header class="hero band"><div class="in">
- <div class="top">
-  <div>
-   <span class="eb">구매 · SCM · 물류관리 | 경력 1년 9개월</span>
-   <h1>권기준<span>Gijun Kwon</span></h1>
-   <p class="one">협력사 12곳을 직접 조율하며<br><em>연간 약 1,400만 원 이상의 비용</em>을 줄인 구매·SCM 담당자</p>
-   <p class="lead">연 매출 100억 원 이상의 진단키트 회사에서 150~200개 품목의 재고를 전담했고, 지금은 화장품 브랜드에서 원부자재 조달부터 OEM 생산, 채널 물류센터 입고까지 공급망 전체를 맡고 있습니다. 단가만 보지 않고 품질·원가·납기를 함께 따져 판단합니다.</p>
-   <div class="acts"><a class="p" href="resume.pdf" download="권기준_이력서.pdf">이력서 PDF 내려받기</a><a href="#contact">연락처 보기</a></div>
-  </div>
-  <img src="photo.png" alt="권기준 증명사진">
+ <div>
+  <div class="kick">구매 · SCM · 물류관리</div>
+  <h1>원부자재부터 창고까지,<br><em>공급망을 숫자로 관리</em>하는<br>구매·SCM 담당자</h1>
+  <p class="lead">연 매출 100억 원 이상의 진단키트 회사에서 150~200개 품목의 재고를 전담했고, 지금은 화장품 브랜드에서 원부자재 조달부터 OEM 생산, 채널 물류센터 입고까지 공급망 전체를 맡고 있습니다.</p>
+  <div class="acts"><a class="p" href="#kpi">핵심 성과 보기</a><a href="resume.pdf" download="권기준_이력서.pdf">이력서 PDF 내려받기</a></div>
  </div>
- <div class="stats">
-  <div><b>1,000<small>만 원</small></b><span>연간 포장재 비용 절감</span></div>
-  <div><b>410<small>만 원+</small></b><span>연간 물류비 절감<br>(약 410만~424만 원)</span></div>
-  <div><b>4<small>%</small></b><span>원료 단가 인하</span></div>
-  <div><b>150~200<small>개</small></b><span>한울바이오 전 품목 재고 전담<br>(연 매출 100억 원 이상)</span></div>
-  <div><b>4~5<small>개월</small></b><span>팀장 부재 기간 팀장 역할 수행<br>결품·오출고 0건</span></div>
-  <div><b>3→10<small>+</small></b><span>스트로베리잼 입사 후<br>늘어난 관리 제품 수</span></div>
+ <div class="card">
+  <div class="top"><img class="ph" src="photo.png" alt="권기준 증명사진"><div><b>권기준</b><span>Gijun Kwon</span></div></div>
+  <dl>
+   <dt>희망 직무</dt><dd>구매 · SCM · 수급관리</dd>
+   <dt>경력</dt><dd>1년 9개월</dd>
+   <dt>현 소속</dt><dd>스트로베리잼(주) 물류 구매팀 주임</dd>
+   <dt>이전 소속</dt><dd>한울바이오 사업운영실</dd>
+   <dt>연락처</dt><dd>010-8366-5537</dd>
+  </dl>
  </div>
 </div></header>
 
 <style>
-.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
-table{width:100%;border-collapse:collapse;font-size:15px}
-th{font-size:13px;color:var(--mut);font-weight:600;text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--soft)}
-td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--sub)}
-tr:last-child td{border-bottom:0}
-td:first-child{font-weight:700;color:var(--ink)}
-td:first-child a{text-decoration:none}
-td:first-child a:hover{color:var(--ac)}
-td.r{font-weight:700;color:var(--ac);white-space:nowrap}
-@media(max-width:700px){table{font-size:14px}thead{display:none}tr{display:grid;padding:12px 14px;border-bottom:1px solid var(--line)}td{border:0;padding:2px 0}td.r{white-space:normal}}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.k{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+.k .c{font-size:13px;color:var(--mut);font-weight:600}
+.k .v{font-size:clamp(28px,3.4vw,36px);font-weight:800;color:var(--ac);line-height:1.15;margin:6px 0 4px;letter-spacing:-.5px}
+.k .v small{font-size:.5em;margin-left:3px;letter-spacing:0}
+.k p{margin:0;font-size:15px;color:var(--sub);line-height:1.5}
+@media(max-width:820px){.kp{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:480px){.kp{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band alt" id="summary"><div class="in">
-<div class="sh"><h2>한눈에 보는 프로젝트</h2><p>제목을 누르면 상세로 이동합니다</p></div>
-<div class="tw"><table><thead><tr><th>프로젝트</th><th>해결한 문제</th><th>내 역할</th><th>결과</th></tr></thead><tbody id="sumRows"></tbody></table></div>
+<section class="band alt" id="kpi"><div class="in">
+<div class="sh"><div class="kick">KEY RESULTS</div><h2>핵심 성과</h2><p>모두 직접 맡은 업무에서 나온 숫자입니다.</p></div>
+<div class="kp" id="kpGrid"></div>
 </div></section>
 
 <style>
-.cp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.c{border:1px solid var(--line);border-radius:12px;padding:20px 22px}
-.c .t{font-size:13px;font-weight:700;color:var(--ac);margin-bottom:4px}
-.c h3{font-size:18px;font-weight:800;margin-bottom:10px}
-.c ul{margin:0;padding-left:18px;color:var(--sub);font-size:15px}
-.c li{margin:4px 0}
-@media(max-width:700px){.cp{grid-template-columns:minmax(0,1fr)}}
+.tl{display:grid;gap:14px}
+.ci{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:24px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:20px 24px;text-decoration:none}
+.ci:hover{border-color:var(--ac2)}
+.ci .lg{height:64px;display:flex;align-items:center;justify-content:center}
+.ci .lg img{max-height:64px;max-width:150px;object-fit:contain}
+.ci b{font-size:19px;font-weight:800}
+.ci p{margin:2px 0 0;color:var(--mut);font-size:15px}
+.ci .d{color:var(--sub);font-size:14px;text-align:right;white-space:nowrap}
+.ci .d strong{display:block;color:var(--ac);font-size:15px}
+@media(max-width:640px){.ci{grid-template-columns:minmax(0,1fr)}.ci .lg{justify-content:flex-start}.ci .d{text-align:left}}
 </style>
-<section class="band" id="fit"><div class="in">
-<div class="sh"><h2>직무 역량과 근거</h2><p>구매·SCM 담당자에게 필요한 4가지</p></div>
-<div class="cp" id="fitGrid"></div>
-</div></section>
-
-<style>
-.chain{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.st{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;position:relative}
-.st:not(:last-child)::after{content:"";position:absolute;right:-10px;top:50%;width:8px;height:8px;border-top:2px solid var(--mut);border-right:2px solid var(--mut);transform:translateY(-50%) rotate(45deg);z-index:1}
-.st b{font-size:13px;color:var(--mut);font-weight:600}
-.st .n{font-size:26px;font-weight:800;margin:2px 0 6px}
-.st small{display:block;font-size:13px;color:var(--mut);line-height:1.5}
-.role{margin-top:14px;background:#fff;border-left:3px solid var(--ac);padding:14px 18px;border-radius:0 8px 8px 0;font-size:15px;color:var(--sub)}
-.role b{color:var(--ink)}
-@media(max-width:700px){.chain{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.st::after{display:none}}
-</style>
-<section class="band alt"><div class="in">
-<div class="sh"><h2>제가 맡고 있는 공급망</h2></div>
-<div class="chain" id="chain"></div>
-<div class="role"><b>역할</b> · 발주서(PO) 작성부터 납기·입고 조율, 채널 물류센터 입고와 재고 대사까지 전 구간을 직접 담당합니다.</div>
-</div></section>
-
-<style>
-.pj{display:grid;gap:20px}
-.grp{display:flex;align-items:center;gap:14px;margin-top:20px;padding-bottom:4px}
-.grp:first-child{margin-top:0}
-.grp img{height:44px;width:auto;max-width:130px;object-fit:contain}
-.grp b{display:block;font-size:19px;font-weight:800}
-.grp span{font-size:14px;color:var(--mut)}
-.p{border:1px solid var(--line);border-radius:14px;overflow:hidden;scroll-margin-top:72px}
-.p .hd{padding:22px 24px 18px;border-bottom:1px solid var(--line)}
-.p .no{font-size:13px;color:var(--mut);font-weight:600}
-.p .big{font-size:clamp(22px,2.8vw,28px);font-weight:800;color:var(--ac);margin:4px 0 2px}
-.p h3{font-size:17px;font-weight:700}
-.p .co{font-size:13px;color:var(--mut);margin-top:2px}
-.psr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.psr div{padding:18px 24px;border-right:1px solid var(--line)}
-.psr div:last-child{border-right:0;background:var(--acs)}
-.psr em{display:block;font-style:normal;font-size:13px;color:var(--mut);font-weight:700;margin-bottom:6px}
-.psr p{margin:0;font-size:15px;color:var(--sub)}
-.qcd{display:flex;flex-wrap:wrap;gap:8px;padding:0 24px 20px;margin-top:-2px}
-.qcd span{font-size:13px;border:1px solid var(--line);border-radius:99px;padding:4px 12px;color:var(--sub);background:#fff}
-.qcd b{color:var(--ac);margin-right:5px}
-.p.has-q .psr{padding-bottom:14px}
-@media(max-width:760px){.psr{grid-template-columns:minmax(0,1fr)}.psr div{border-right:0;border-bottom:1px solid var(--line)}.psr div:last-child{border-bottom:0}}
-</style>
-<section class="band" id="projects"><div class="in">
-<div class="sh"><h2>프로젝트 상세</h2><p>문제 → 한 일 → 결과</p></div>
-<div class="pj" id="pjList"></div>
-</div></section>
-
-<style>
-.jobs{display:grid;gap:16px}
-.job{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px}
-.job .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
-.job h3{font-size:19px;font-weight:800;display:flex;align-items:center;gap:12px}
-.job h3 img.lg{height:36px;width:auto;max-width:110px;object-fit:contain}
-.job .pd{color:var(--mut);font-size:14px}
-.job .rl{color:var(--mut);font-size:15px;margin:2px 0 10px}
-.job ul{margin:0;padding-left:18px;color:var(--sub)}
-.job li{margin:4px 0}
-.job li b{color:var(--ac)}
-</style>
-<section class="band alt" id="career"><div class="in">
-<div class="sh"><h2>경력</h2><p>총 1년 9개월</p></div>
-<div class="jobs">
- <div class="job"><div class="top"><h3><img class="lg" src="logo_sgem.png" alt="">스트로베리잼(주)</h3><span class="pd">2026.07 – 재직중</span></div>
- <div class="rl">물류 구매팀 · 주임 · 화장품 브랜드 OKEE 구매·SCM</div>
- <ul>
-  <li>제품 <b>3개 → 10개 이상</b>으로 늘어나는 동안 사급원료·단상자·인박스·아웃박스·완제품 발주를 처음부터 끝까지 전담</li>
-  <li>OEM 4개사(제닉·씨앤씨·코리아나·코스맥스)와 직접 소통하며 생산 일정·입고 조율</li>
-  <li>원부자재 협력사 8곳 관리 (원료 3 · 용기 2 · 단상자 1 · 아웃박스 2)</li>
-  <li>창고 4곳(3PL·쿠팡그로스·품고·사무실) 입출고를 재고자산 시트로 관리하고, 사방넷·쿠팡 주문 데이터와 매일 대사</li>
- </ul></div>
- <div class="job"><div class="top"><h3><img class="lg" src="logo_hanwool.png" alt="">한울바이오</h3><span class="pd">2024.09 – 2025.11 · 1년 3개월</span></div>
- <div class="rl">사업운영실 · 사원 · 진단키트 물류관리 · 연 매출 100억 원 이상</div>
- <ul>
-  <li>진단키트 <b>150~200개 품목</b>의 재고·수불·LOT를 ERP로 전담 관리 (회사 전체 재고)</li>
-  <li>팀장 부재 <b>약 4~5개월간 팀장 역할 수행</b>, 결품·오출고 없이 운영</li>
-  <li>병원 포함 거래처 30여 곳의 발주 주기와 출고 기준 설정</li>
-  <li>교환·반품 원인 분석, 세금계산서·거래명세서 발행과 월 마감 정산, 거래처별 채산성 분석</li>
- </ul></div>
- <div class="job"><div class="top"><h3>르노삼성자동차 <span style="font-size:14px;font-weight:500;color:var(--mut)">아르바이트</span></h3><span class="pd">2018.03 – 2019.03</span></div>
- <div class="rl">자재관리</div>
- <ul><li>자재 발주, 생산 라인 공급, 출하 업무를 하며 제조 현장의 자재 흐름을 경험</li></ul></div>
+<section class="band"><div class="in">
+<div class="sh"><div class="kick">CAREER</div><h2>경력 요약</h2><p>총 1년 9개월 · 회사를 누르면 상세로 이동합니다</p></div>
+<div class="tl">
+ <a class="ci" href="#sgem"><div class="lg"><img src="logo_sgem.png" alt="스트로베리잼 로고"></div><div><b>스트로베리잼(주)</b><p>물류 구매팀 · 주임 · 화장품 브랜드 OKEE 구매·SCM 전담</p></div><div class="d"><strong>재직중</strong>2026.07 –</div></a>
+ <a class="ci" href="#hanwool"><div class="lg"><img src="logo_hanwool.png" alt="한울바이오 로고"></div><div><b>한울바이오</b><p>사업운영실 · 사원 · 진단키트 150~200개 품목 재고 전담</p></div><div class="d"><strong>1년 3개월</strong>2024.09 – 2025.11</div></a>
 </div>
+</div></section>
+
+<style>
+.chap{scroll-margin-top:64px}
+.ch{display:flex;align-items:center;gap:22px;padding-bottom:22px;border-bottom:2px solid var(--ink);margin-bottom:24px}
+.ch .lg{width:120px;height:72px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;flex:none}
+.ch .lg img{max-width:100%;max-height:100%;object-fit:contain}
+.ch .no{font-size:13px;font-weight:700;color:var(--ac)}
+.ch h2{font-size:clamp(24px,3vw,30px);font-weight:800}
+.ch p{margin:2px 0 0;color:var(--mut)}
+.info{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;margin-bottom:34px}
+.info div{padding:16px 18px;border-right:1px solid var(--line)}
+.info div:last-child{border-right:0}
+.info span{display:block;font-size:13px;color:var(--mut)}
+.info b{display:block;font-size:17px;font-weight:800;margin-top:2px;line-height:1.4}
+.info small{display:block;font-size:13px;color:var(--mut);margin-top:2px;line-height:1.45}
+@media(max-width:760px){.info{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.info div:nth-child(2n){border-right:0}.info div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+h3.sub{font-size:19px;font-weight:800;margin:0 0 14px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:40px}
+.fs{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.fs h4{margin:0;background:var(--ac2);color:#fff;font-size:15px;padding:10px 16px;font-weight:700}
+.fs h4 span{opacity:.7;margin-right:6px;font-weight:500}
+.fs ul{margin:0;padding:12px 16px 14px 32px;font-size:14.5px;color:var(--sub)}
+.fs li{margin:4px 0}
+.fs li b{color:var(--ac)}
+@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:520px){.flow{grid-template-columns:minmax(0,1fr)}}
+.pj{display:grid;gap:16px}
+.p{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.p .hd{padding:20px 24px 16px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-end;border-bottom:1px solid var(--line)}
+.p .t{font-size:13px;color:var(--mut);font-weight:600}
+.p h4{margin:2px 0 0;font-size:18px;font-weight:800}
+.p .big{font-size:clamp(20px,2.4vw,24px);font-weight:800;color:var(--ac);letter-spacing:-.3px}
+.psr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.psr div{padding:16px 24px 18px;border-right:1px solid var(--line)}
+.psr div:last-child{border-right:0;background:var(--acs)}
+.psr em{display:block;font-style:normal;font-size:12.5px;color:var(--mut);font-weight:700;margin-bottom:5px}
+.psr p{margin:0;font-size:15px;color:var(--sub)}
+.qcd{display:flex;flex-wrap:wrap;gap:8px;padding:0 24px 18px}
+.qcd span{font-size:13px;border:1px solid var(--line);border-radius:99px;padding:4px 12px;color:var(--sub)}
+.qcd b{color:var(--ac);margin-right:5px}
+@media(max-width:760px){.psr{grid-template-columns:minmax(0,1fr)}.psr div{border-right:0;border-bottom:1px solid var(--line)}.psr div:last-child{border-bottom:0}.p .hd{display:block}}
+</style>
+
+<section class="band alt chap" id="sgem"><div class="in">
+ <div class="ch"><div class="lg"><img src="logo_sgem.png" alt="스트로베리잼 로고"></div><div><div class="no">CAREER 1 · 현 직장</div><h2>스트로베리잼(주)</h2><p>물류 구매팀 · 주임 · 2026.07 – 재직중</p></div></div>
+ <div class="info">
+  <div><span>주력 제품</span><b>OKEE 스킨케어</b><small>흑진주 · 나노다이아몬드 라인</small></div>
+  <div><span>관리 제품 수</span><b>3개 → 10개 이상</b><small>입사 후 라인업 확대</small></div>
+  <div><span>직접 관리 협력사</span><b>12곳</b><small>원부자재 8곳 · OEM 4개사</small></div>
+  <div><span>소속 · 직급</span><b>물류 구매팀 · 주임</b><small>구매·SCM 전담</small></div>
+ </div>
+ <h3 class="sub">단계별 담당 업무</h3>
+ <div class="flow">
+  <div class="fs"><h4><span>1</span>원부자재 조달</h4><ul><li>원료 3 · 용기 2(국내·중국) · 단상자 1 · 아웃박스 2곳 발주·납기 관리</li><li>MOQ 협상, <b>원료 단가 약 4% 인하</b></li><li>포장재 대량 구매 전환, <b>연 약 1,000만 원 절감</b></li></ul></div>
+  <div class="fs"><h4><span>2</span>OEM 생산</h4><ul><li>제닉 · 씨앤씨 · 코리아나 · 코스맥스 발주서(PO) 작성</li><li>OEM 담당자와 직접 소통하며 생산 일정 조율</li><li>원료 입고 사전등록 · COA 제출 대응</li></ul></div>
+  <div class="fs"><h4><span>3</span>물류 · 채널 입고</h4><ul><li>3PL · 쿠팡 로켓그로스·로켓배송 · 11번가 내일배송 입고 운영</li><li>품고 → 11번가 이전, <b>물류비 연 약 410만~424만 원 절감</b></li><li>쿠팡 재고 재편으로 보관비 절감</li></ul></div>
+  <div class="fs"><h4><span>4</span>재고 · 데이터</h4><ul><li>창고 4곳 입출고를 재고자산 시트로 관리</li><li>사방넷 · 쿠팡 주문 데이터와 매일 대사</li><li>세트 상품 낱개 환산, 안전재고 산출</li></ul></div>
+ </div>
+ <h3 class="sub">주요 프로젝트</h3>
+ <div class="pj" id="pjS"></div>
+</div></section>
+
+<section class="band chap" id="hanwool"><div class="in">
+ <div class="ch"><div class="lg"><img src="logo_hanwool.png" alt="한울바이오 로고"></div><div><div class="no">CAREER 2</div><h2>한울바이오</h2><p>사업운영실 · 사원 · 2024.09 – 2025.11 (1년 3개월)</p></div></div>
+ <div class="info">
+  <div><span>주력 제품</span><b>진단키트</b><small>병원 등 거래처 공급</small></div>
+  <div><span>회사 규모</span><b>연 매출 100억 원 이상</b><small>진단키트 유통</small></div>
+  <div><span>관리 품목 수</span><b>150~200개</b><small>회사 전체 재고 전담</small></div>
+  <div><span>소속 · 직급</span><b>사업운영실 · 사원</b><small>팀장 부재 시 팀장 역할 4~5개월</small></div>
+ </div>
+ <h3 class="sub">단계별 담당 업무</h3>
+ <div class="flow">
+  <div class="fs"><h4><span>1</span>발주</h4><ul><li>병원 포함 거래처 30여 곳 발주·납품 일정 관리</li><li>거래처별 소진 속도 분석, 발주 주기 개별 설정</li></ul></div>
+  <div class="fs"><h4><span>2</span>입고 · LOT 관리</h4><ul><li><b>150~200개 품목</b> 재고·수불·LOT를 ERP로 전담</li><li>LOT 입력 기준 정리, 매일 재고 점검</li></ul></div>
+  <div class="fs"><h4><span>3</span>출고</h4><ul><li>유통기한·잔량 기준 선입선출 출고 우선순위 설정</li><li>거래처별 출고 기준 설정</li></ul></div>
+  <div class="fs"><h4><span>4</span>반품 · 정산</h4><ul><li>교환·반품 원인 분석, 영업부와 공유</li><li>세금계산서·거래명세서 발행, 월 마감 정산</li><li>거래처별 채산성 분석</li></ul></div>
+ </div>
+ <h3 class="sub">주요 프로젝트</h3>
+ <div class="pj" id="pjH"></div>
+</div></section>
+
+<style>
+.cp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.cc .t{font-size:13px;font-weight:700;color:var(--ac)}
+.cc h3{font-size:18px;font-weight:800;margin:2px 0 10px}
+.cc ul{margin:0;padding-left:18px;color:var(--sub);font-size:15px}
+.cc li{margin:4px 0}
+@media(max-width:720px){.cp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="fit"><div class="in">
+<div class="sh"><div class="kick">COMPETENCY</div><h2>직무 역량과 근거</h2><p>구매·SCM 담당자에게 필요한 4가지를 실제 경험으로 보여드립니다.</p></div>
+<div class="cp" id="fitGrid"></div>
 </div></section>
 
 <style>
 .ex{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .ex h3{font-size:16px;margin-bottom:10px}
 .ex ul{margin:0;padding:0;list-style:none}
-.ex li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;display:flex;justify-content:space-between;gap:10px}
+.ex li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;display:flex;justify-content:space-between;gap:10px}
 .ex li span{color:var(--mut);white-space:nowrap;font-size:14px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags span{background:var(--soft);border:1px solid var(--line);padding:4px 10px;border-radius:6px;font-size:14px}
+.tags span{background:var(--acs);color:var(--ac);padding:5px 11px;border-radius:6px;font-size:14px;font-weight:600}
 @media(max-width:760px){.ex{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="etc"><div class="in">
-<div class="sh"><h2>자격 · 학력 · 도구</h2></div>
+<div class="sh"><div class="kick">PROFILE</div><h2>자격 · 학력 · 도구</h2></div>
 <div class="ex">
  <div><h3>자격 · 수상</h3><ul>
   <li>ERP물류정보관리사 2급 <span>2026.04</span></li>
   <li>컴퓨터활용능력 2급 <span>2026.06</span></li>
   <li>유통관리사 2급 <span>2023.09</span></li>
   <li>청주대 경영학과 학술제 우수상 <span>2023.11</span></li></ul></div>
- <div><h3>학력 · 병역</h3><ul>
+ <div><h3>학력 · 병역 · 기타</h3><ul>
   <li>청주대학교 경영학과 졸업 <span>2024.03</span></li>
-  <li>문일고등학교 졸업 <span>2017.03</span></li>
-  <li>사회복무요원 소집해제 <span>2021.06</span></li></ul></div>
- <div><h3>사용 도구</h3><div class="tags"><span>ERP</span><span>Excel</span><span>Google Sheets</span><span>사방넷</span><span>쿠팡윙</span><span>Python</span><span>AI 업무 자동화</span></div>
- <h3 style="margin-top:20px">업무 키워드</h3><div class="tags"><span>원부자재 구매</span><span>OEM 관리</span><span>MOQ 협상</span><span>원가 산출</span><span>납기관리</span><span>안전재고</span><span>3PL 운영</span><span>로켓그로스</span><span>11번가 내일배송</span><span>LOT 관리</span></div></div>
+  <li>사회복무요원 소집해제 <span>2021.06</span></li>
+  <li>르노삼성자동차 자재관리 아르바이트 <span>2018–2019</span></li></ul></div>
+ <div><h3>사용 도구</h3><div class="tags"><span>ERP</span><span>Excel</span><span>Google Sheets</span><span>사방넷</span><span>쿠팡윙</span><span>Python</span><span>AI 업무 자동화</span></div></div>
 </div>
 </div></section>
 
 <style>
-footer{background:var(--ink);color:#fff}
+footer{background:var(--ac);color:#fff}
 footer .in{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
-footer h2{font-size:24px;font-weight:800}
-footer p{margin:6px 0 0;color:#b8bcc6}
-footer .c{font-size:17px}
-footer .c b{font-size:20px}
+footer h2{font-size:clamp(22px,2.6vw,28px);font-weight:800}
+footer p{margin:6px 0 0;color:#d6e0ee}
+footer .c{font-size:16px;color:#d6e0ee}
+footer .c b{display:block;font-size:22px;color:#fff}
 footer a{color:#fff}
 </style>
 <footer class="band" id="contact"><div class="in">
- <div><h2>구매 · SCM 포지션에서 함께하고 싶습니다</h2><p>원가와 공급 안정성, 두 가지를 숫자로 증명하겠습니다.</p></div>
- <div class="c">휴대폰 <b>010-8366-5537</b><p><a href="resume.pdf" download="권기준_이력서.pdf">이력서 PDF</a> · <a href="#top">맨 위로</a></p></div>
+ <div><h2>원가와 공급 안정성, 두 가지를 숫자로 증명하겠습니다</h2><p>구매 · SCM · 수급관리 포지션</p></div>
+ <div class="c">휴대폰<b>010-8366-5537</b><p><a href="resume.pdf" download="권기준_이력서.pdf">이력서 PDF</a> · <a href="#top">맨 위로</a></p></div>
 </div></footer>
 
 <script>
 {
-const pj=[
- {id:'p1',sp:'품목 증가로 발주·일정 관리 복잡도 급증',big:'제품 3개 → 10개 이상, 전 품목 일정 내 입고',t:'제품 라인업 확대 대응',co:'스트로베리잼',p:'품목 하나에 원료·용기·단상자·인박스·아웃박스·완제품 발주가 따라붙고, 협력사마다 리드타임·MOQ가 달라 한 곳만 늦어도 전체 일정이 밀리는 구조',a:'출시일에서 거꾸로 계산해 협력사별 발주 시점을 정하고, OEM 4개사 담당자와 직접 소통하며 생산 일정과 진행 상황을 수시로 공유·조율',o:'늘어난 품목 모두를 계획한 일정 안에 생산·입고',s:'원부자재·OEM 발주 전담'},
- {id:'p2',sp:'소량 반복 구매로 단가·배송비 누적',big:'연간 약 1,000만 원 절감',t:'3PL 출고 포장재 구매 구조 개선',co:'스트로베리잼',p:'박스·테이프를 필요할 때마다 소량으로 반복 구매해 단가와 배송비 부담이 누적',a:'월 출고량으로 소요량을 산정하고, 복수 공급처의 단가·MOQ·납품 조건을 비교해 공급처를 정한 뒤 대량 구매로 전환',o:'연간 약 1,000만 원 비용 절감',q:[['Q','박스 강도·규격 확인'],['C','배송비·MOQ까지 합친 총비용 비교'],['D','리드타임·보관 공간·재발주 시점']],s:'소요량 산정·공급처 비교·전환'},
- {id:'p3',sp:'창고 물류비·쿠팡 보관비 부담',big:'물류비 연간 약 410만~424만 원 절감',t:'물류 채널 재편',co:'스트로베리잼',p:'입사 당시 네이버 내일배송(품고)·쿠팡 로켓배송·3PL로 나뉜 구조에서 품고 물류비 부담이 크고, 쿠팡에는 판매가 느린 품목까지 쌓여 보관비 발생',a:'품고 창고 재고를 11번가 내일배송 물류센터로 이전하고, 쿠팡 판매 데이터로 잘 팔리는 품목 위주로 입고 재고를 재편',o:'물류비 연간 약 410만~424만 원 절감, 쿠팡 보관비 절감',s:'창고 이전·채널 재고 재편'},
- {id:'p4',sp:'소량 구매로 원료 단가가 높음',big:'원료 단가 약 4% 인하',t:'사급원료 MOQ 협상',co:'스트로베리잼',p:'OEM에 공급하는 원료를 필요한 만큼만 사면 단가가 높음',a:'OEM 4개사 제품별 1만 개 기준 원료 소요량·원가를 산출해 MOQ 협상 근거로 쓰고, OEM사와 원료 입고 사전등록·입고 일정을 직접 조율',o:'대량 구매 시 단가 약 4% 인하 조건 확보',q:[['C','물량을 늘리면 재고 부담'],['D','OEM 생산 일정에 맞춘 입고'],['Q','납품 전 COA 제출 기준 준수']],s:'소요량·원가 산출, 협상'},
- {id:'p5',sp:'계획 대비 미입고·납기 지연',big:'지연 건을 먼저 찾아 대응',t:'OEM 4개사 발주·입고 관리',co:'스트로베리잼',p:'차수별 계획 수량과 실제 입고 수량이 다르거나 납기가 늦어지는 경우 발생',a:'발주서(PO)를 작성하고 거래처별 단가를 관리하며, 차수별 계획 대비 입고를 비교해 미입고·납기 지연을 OEM사 담당자와 직접 소통하며 조율',o:'차수별 입고 비교표로 지연 건을 먼저 찾아 대응',s:'PO 작성·입고 비교·조율'},
- {id:'p6',sp:'창고 4곳·세트 상품으로 재고 불일치',big:'창고 4곳 재고를 한 시트로',t:'재고 데이터 관리 체계 운영',co:'스트로베리잼',p:'3PL·쿠팡그로스·품고·사무실로 재고가 나뉘고, 클렌징·에센스·미스트가 단품과 여러 세트로 팔려 실제 재고 수량이 맞지 않음',a:'세트 구성을 낱개 단위로 환산해 입출고를 재고자산 시트 한 곳에 기록하고, 사방넷·쿠팡 주문 데이터와 3PL 재고를 매일 대사. 판매량 평균·표준편차로 안전재고 산출',o:'창고별 현재고와 입고 예정을 한 시트에서 확인하고, 수량 불일치를 바로 찾아 수정',s:'낱개 환산·일일 대사·안전재고'},
- {id:'h1',sp:'150~200개 품목, LOT·유통기한 오류가 곧 품질 리스크',big:'150~200개 품목 재고를 혼자 전담',t:'진단키트 전 품목 재고·LOT 관리',co:'한울바이오',p:'연 매출 100억 원 이상 회사의 진단키트 150~200개 품목을 관리해야 했고, 진단키트는 LOT와 유통기한 오류가 곧 품질 리스크로 이어지는 품목',a:'LOT 입력 기준을 정리해 ERP 재고 반영 방식을 정비하고, 유통기한·잔량 기준으로 선입선출 출고 우선순위를 설정. 매일 재고를 점검해 이상 수량의 원인을 확인·기록',o:'회사 전체 재고를 전담하며 ERP 재고 데이터 정합성 확보',s:'전 품목 재고·LOT 전담'},
- {id:'h2',sp:'관리자 공백으로 팀 업무 전체를 혼자 맡음',big:'4~5개월 팀장 역할 수행, 결품·오출고 0건',t:'팀장 부재 기간 팀장 역할 대행',co:'한울바이오',p:'팀장 육아휴직으로 사업운영실의 재고·발주·출고·거래처 대응과 의사결정을 혼자 맡게 됨',a:'업무별 긴급도와 공급 흐름에 미치는 영향으로 우선순위를 정하고, 매일 처리 항목을 미리 정리해 대응. 거래처 30여 곳의 납품 일정과 LOT·유통기한 관리를 직접 판단',o:'약 4~5개월 동안 결품·오출고 없이 공급 안정성 유지',s:'팀장 업무 전반 대행'},
- {id:'h3',sp:'거래처마다 납품 주기·소진 속도가 다름',big:'거래처 30여 곳 맞춤 발주 주기 설정',t:'거래처별 발주·출고 기준 설정',co:'한울바이오',p:'병원을 포함한 거래처 30여 곳의 납품 주기와 소진 속도가 달라 일괄 기준으로는 결품이나 과잉 재고가 생김',a:'거래처별 납품 주기와 소진 속도를 분석해 출고 기준과 발주 주기를 거래처마다 따로 설정',o:'거래처별 맞춤 기준으로 발주·납품 일정 운영',s:'소진 속도 분석·기준 설정'},
- {id:'h4',sp:'같은 유형의 교환·반품 오류 반복',big:'반품 원인을 데이터로 정리해 반복 오류 감소',t:'교환·반품 원인 분석과 월 마감 정산',co:'한울바이오',p:'교환·반품이 같은 유형으로 반복되고, 거래처 30여 곳의 월 마감 정산에서 출고 데이터와 발행 내역이 어긋날 위험',a:'교환·반품 건별 발생 시점·유형을 기록해 원인을 분석하고 영업부와 공유. 출고 데이터와 세금계산서·거래명세서 발행 내역을 대조해 정산 오류를 사전 점검',o:'반복 오류 유형을 운영 기준에 반영하고, 거래처별 채산성 분석과 내부 보고 양식 정비',s:'원인 분석·정산 대조'}];
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('sumRows').innerHTML=pj.map(x=>`<tr><td><a href="#${x.id}">${e(x.t)}</a></td><td>${e(x.sp)}</td><td>${e(x.s)}</td><td class="r">${e(x.big)}</td></tr>`).join('');
-const logo={'스트로베리잼':['logo_sgem.png','스트로베리잼(주)','화장품 브랜드 OKEE · 2026.07 – 재직중'],'한울바이오':['logo_hanwool.png','한울바이오','진단키트 · 연 매출 100억 원 이상 · 2024.09 – 2025.11']};let last='';
-document.getElementById('pjList').innerHTML=pj.map((x,i)=>{let g='';if(x.co!==last){last=x.co;const L=logo[x.co];g=`<div class="grp"><img src="${L[0]}" alt="${e(L[1])} 로고"><div><b>${e(L[1])}</b><span>${e(L[2])}</span></div></div>`}return g+`<article class="p${x.q?' has-q':''}" id="${x.id}"><div class="hd"><div class="no">프로젝트 ${i+1} · ${e(x.co)}</div><div class="big">${e(x.big)}</div><h3>${e(x.t)}</h3></div><div class="psr"><div><em>문제</em><p>${e(x.p)}</p></div><div><em>한 일</em><p>${e(x.a)}</p></div><div><em>결과</em><p>${e(x.o)}</p></div></div>${x.q?'<div class="qcd">'+x.q.map(q=>`<span><b>${q[0]}</b>${e(q[1])}</span>`).join('')+'</div>':''}</article>`}).join('');
+const kp=[
+ ['스트로베리잼','1,000','만 원','연간 포장재 비용 절감 (소량 반복 구매 → 대량 구매)'],
+ ['스트로베리잼','410~424','만 원','연간 물류비 절감 (품고 → 11번가 창고 이전)'],
+ ['스트로베리잼','4','%','원료 단가 인하 (MOQ 협상)'],
+ ['스트로베리잼','3→10','개+','입사 후 늘어난 관리 제품 수, 발주 전 과정 전담'],
+ ['한울바이오','150~200','개','연 매출 100억 원 이상 회사의 전 품목 재고 전담'],
+ ['한울바이오','4~5','개월','팀장 부재 기간 팀장 역할 수행, 결품·오출고 0건']];
+document.getElementById('kpGrid').innerHTML=kp.map(k=>`<div class="k"><div class="c">${e(k[0])}</div><div class="v">${e(k[1])}<small>${e(k[2])}</small></div><p>${e(k[3])}</p></div>`).join('');
+const P=x=>`<article class="p"><div class="hd"><div><div class="t">${e(x.t)}</div><h4>${e(x.h)}</h4></div><div class="big">${e(x.big)}</div></div><div class="psr"><div><em>문제</em><p>${e(x.p)}</p></div><div><em>한 일</em><p>${e(x.a)}</p></div><div><em>결과</em><p>${e(x.o)}</p></div></div>${x.q?'<div class="qcd">'+x.q.map(q=>`<span><b>${q[0]}</b>${e(q[1])}</span>`).join('')+'</div>':''}</article>`;
+const S=[
+ {t:'라인업 확대 대응',h:'제품 3개 → 10개 이상, 발주 전 과정 전담',big:'전 품목 일정 내 입고',p:'품목 하나에 원료·용기·단상자·인박스·아웃박스·완제품 발주가 따라붙고, 협력사마다 리드타임·MOQ가 달라 한 곳만 늦어도 전체 일정이 밀리는 구조',a:'출시일에서 거꾸로 계산해 협력사별 발주 시점을 정하고, OEM 4개사 담당자와 직접 소통하며 생산 일정과 진행 상황을 수시로 공유·조율',o:'늘어난 품목 모두를 계획한 일정 안에 생산·입고'},
+ {t:'구매 원가 절감',h:'3PL 출고 포장재 구매 구조 개선',big:'연 약 1,000만 원 절감',p:'박스·테이프를 필요할 때마다 소량으로 반복 구매해 단가와 배송비 부담이 누적',a:'월 출고량으로 소요량을 산정하고, 복수 공급처의 단가·MOQ·납품 조건을 비교해 공급처를 정한 뒤 대량 구매로 전환',o:'연간 약 1,000만 원 비용 절감',q:[['Q','박스 강도·규격 확인'],['C','배송비·MOQ까지 합친 총비용 비교'],['D','리드타임·보관 공간·재발주 시점']]},
+ {t:'물류비 절감',h:'물류 채널 재편',big:'연 약 410만~424만 원 절감',p:'입사 당시 네이버 내일배송(품고)·쿠팡 로켓배송·3PL로 나뉜 구조에서 품고 물류비 부담이 크고, 쿠팡에는 판매가 느린 품목까지 쌓여 보관비 발생',a:'품고 창고 재고를 11번가 내일배송 물류센터로 이전하고, 쿠팡 판매 데이터로 잘 팔리는 품목 위주로 입고 재고를 재편',o:'물류비 연간 약 410만~424만 원 절감, 쿠팡 보관비 절감'},
+ {t:'원료 단가 협상',h:'사급원료 MOQ 협상',big:'원료 단가 약 4% 인하',p:'OEM에 공급하는 원료를 필요한 만큼만 사면 단가가 높음',a:'OEM 4개사 제품별 1만 개 기준 원료 소요량·원가를 산출해 MOQ 협상 근거로 쓰고, OEM사와 원료 입고 사전등록·입고 일정을 직접 조율',o:'대량 구매 시 단가 약 4% 인하 조건 확보',q:[['C','물량을 늘리면 재고 부담'],['D','OEM 생산 일정에 맞춘 입고'],['Q','납품 전 COA 제출 기준 준수']]},
+ {t:'재고 데이터',h:'창고 4곳 재고 관리 체계 운영',big:'재고 불일치 즉시 수정',p:'3PL·쿠팡그로스·품고·사무실로 재고가 나뉘고, 단품과 여러 세트 구성으로 팔려 실제 재고 수량이 맞지 않음',a:'세트 구성을 낱개 단위로 환산해 입출고를 한 시트에 기록하고, 사방넷·쿠팡 주문 데이터와 창고 재고를 매일 대사. 판매량 평균·표준편차로 안전재고 산출',o:'창고별 현재고와 입고 예정을 한 곳에서 확인하고, 수량 불일치를 바로 찾아 수정'}];
+const H=[
+ {t:'전 품목 재고 관리',h:'진단키트 150~200개 품목 재고·LOT 전담',big:'회사 전체 재고 전담',p:'연 매출 100억 원 이상 회사의 진단키트 150~200개 품목을 관리해야 했고, 진단키트는 LOT와 유통기한 오류가 곧 품질 리스크로 이어지는 품목',a:'LOT 입력 기준을 정리해 ERP 재고 반영 방식을 정비하고, 유통기한·잔량 기준으로 선입선출 출고 우선순위를 설정. 매일 재고를 점검해 이상 수량의 원인을 확인·기록',o:'회사 전체 재고를 전담하며 ERP 재고 데이터 정합성 확보'},
+ {t:'리더십',h:'팀장 부재 기간 팀장 역할 수행',big:'4~5개월 · 결품·오출고 0건',p:'팀장 육아휴직으로 사업운영실의 재고·발주·출고·거래처 대응과 의사결정을 혼자 맡게 됨',a:'업무별 긴급도와 공급 흐름에 미치는 영향으로 우선순위를 정하고, 매일 처리 항목을 미리 정리해 대응. 거래처 30여 곳의 납품 일정과 LOT·유통기한 관리를 직접 판단',o:'약 4~5개월 동안 결품·오출고 없이 공급 안정성 유지'},
+ {t:'발주 기준 설계',h:'거래처별 발주·출고 기준 설정',big:'거래처 30여 곳 맞춤 운영',p:'병원을 포함한 거래처 30여 곳의 납품 주기와 소진 속도가 달라 일괄 기준으로는 결품이나 과잉 재고가 생김',a:'거래처별 납품 주기와 소진 속도를 분석해 출고 기준과 발주 주기를 거래처마다 따로 설정',o:'거래처별 맞춤 기준으로 발주·납품 일정 운영'},
+ {t:'오류 개선 · 정산',h:'교환·반품 원인 분석과 월 마감 정산',big:'반복 오류를 운영 기준에 반영',p:'교환·반품이 같은 유형으로 반복되고, 거래처 30여 곳 월 마감에서 출고 데이터와 발행 내역이 어긋날 위험',a:'교환·반품 건별 발생 시점·유형을 기록해 원인을 분석하고 영업부와 공유. 출고 데이터와 세금계산서·거래명세서 발행 내역을 대조해 정산 오류를 사전 점검',o:'반복 오류 유형을 운영 기준에 반영하고, 거래처별 채산성 분석과 보고 양식 정비'}];
+document.getElementById('pjS').innerHTML=S.map(P).join('');
+document.getElementById('pjH').innerHTML=H.map(P).join('');
 const fit=[
- {t:'원가',h:'숫자로 협상합니다',l:['제품별 1만 개 기준 원료 소요량·원가를 산출해 MOQ 협상 근거로 사용, 단가 약 4% 인하','단가만이 아니라 배송비·MOQ까지 합친 총비용으로 공급처를 비교해 포장재 연 약 1,000만 원 절감']},
- {t:'협력사',h:'직접 소통하고 조율합니다',l:['OEM 4개사(제닉·씨앤씨·코리아나·코스맥스)와 생산 일정·입고·원료 사전등록을 직접 조율','원료·용기(국내·중국)·단상자·아웃박스 협력사 8곳의 발주와 납기 관리']},
- {t:'재고',h:'데이터로 판단합니다',l:['한울바이오 150~200개 품목 재고·LOT를 ERP로 전담, 유통기한 기준 선입선출 운영','사방넷·쿠팡 주문 데이터와 창고 재고를 매일 대사, 쿠팡 판매 데이터로 재고 재편']},
- {t:'공급 안정',h:'공급이 끊기지 않게 합니다',l:['차수별 계획 대비 입고를 비교해 미입고·납기 지연을 먼저 찾아 대응','한울바이오 팀장 부재 4~5개월간 팀장 역할을 맡아 거래처 30여 곳 공급을 결품·오출고 없이 유지']}];
-document.getElementById('fitGrid').innerHTML=fit.map(f=>`<div class="c"><div class="t">${e(f.t)}</div><h3>${e(f.h)}</h3><ul>${f.l.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div>`).join('');
-const ch=[['원부자재 협력사','8곳','원료 3 · 용기 2 (국내·중국) · 단상자 1 · 아웃박스 2'],['OEM 제조사','4곳','제닉 · 씨앤씨 · 코리아나 · 코스맥스'],['물류','3채널','3PL · 쿠팡 로켓그로스·로켓배송 · 11번가 내일배송'],['판매 제품','10+','입사 당시 3개']];
-document.getElementById('chain').innerHTML=ch.map(c=>`<div class="st"><b>${c[0]}</b><div class="n">${c[1]}</div><small>${c[2]}</small></div>`).join('');
+ ['원가','숫자로 협상합니다',['제품별 1만 개 기준 원료 소요량·원가를 산출해 MOQ 협상, 단가 약 4% 인하','배송비·MOQ까지 합친 총비용으로 공급처를 비교해 포장재 연 약 1,000만 원 절감']],
+ ['협력사','직접 소통하고 조율합니다',['OEM 4개사(제닉·씨앤씨·코리아나·코스맥스)와 생산 일정·입고를 직접 조율','원료·용기(국내·중국)·단상자·아웃박스 협력사 8곳 발주와 납기 관리']],
+ ['재고','데이터로 판단합니다',['한울바이오 150~200개 품목 재고·LOT를 ERP로 전담, 유통기한 기준 선입선출','사방넷·쿠팡 주문 데이터와 창고 재고를 매일 대사, 판매 데이터로 재고 재편']],
+ ['공급 안정','공급이 끊기지 않게 합니다',['팀장 부재 4~5개월간 팀장 역할을 맡아 거래처 30여 곳 공급을 결품·오출고 없이 유지','차수별 계획 대비 입고를 비교해 미입고·납기 지연을 먼저 찾아 대응']]];
+document.getElementById('fitGrid').innerHTML=fit.map(f=>`<div class="cc"><div class="t">${e(f[0])}</div><h3>${e(f[1])}</h3><ul>${f[2].map(x=>`<li>${e(x)}</li>`).join('')}</ul></div>`).join('');
 }
 </script>
 </body></html>
